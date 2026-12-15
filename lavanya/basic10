@@ -1,0 +1,6 @@
+first= "Hello"
+second = "World"
+plus=first + " " + second
+print(plus)
+formate=f"{first} {second}"
+print(formate)

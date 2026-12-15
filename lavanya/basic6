@@ -1,0 +1,4 @@
+course = "Python Full Stack"
+price = 25.5
+
+print(f"Course: {course} | Price: ${price}")

@@ -1,0 +1,4 @@
+a=b=c="orange"
+print(a,end=" ")
+print(b,end=" ")
+print(c,end=" ")

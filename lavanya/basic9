@@ -1,0 +1,3 @@
+course= " Python"
+rating = 4.8579
+print(f"course:{course}  | Rating:{rating}")

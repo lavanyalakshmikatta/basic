@@ -1,0 +1,12 @@
+a = int(input("enter a number:"))
+print(a)
+print(type(a))
+b = str(input("enter some value:"))
+print(b)
+print(type(b))
+c = float(input("enter some float value:"))
+print(c)
+print(type(c))
+my_complex = 3+4j
+print(my_complex)
+print(type(my_complex))
